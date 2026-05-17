@@ -1,0 +1,97 @@
+body,html{
+    height:100%;
+}
+#info{
+    width: 100%;
+    height:3%;
+    background-color: lightgray;
+    display:flex;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+#kontakt-nav,#karty{
+    width:15;
+    height:80%;
+    margin-top: 0.2%;
+    margin-left: 35%;
+    color:black;
+}
+#nav{
+    width: 100%;
+    height:10%;
+    display: flex;
+    border-bottom: 1px solid black;
+}
+button{
+    width:5%;
+    height:60%;
+    margin-top: 1%;
+    margin-left: 2%;
+    font-size: 150%;
+    color:black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: white;
+    border:none;
+}
+button:hover{
+    background-color: black;
+    color: white;
+    border-radius: 10%;
+    transition: 0.5s;
+}
+#btn1{
+    margin-left: 20%;
+}
+h1{
+    margin-left: 10%;
+    margin-top: 1%;
+    font-size: 300%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+#ucet{
+    margin-left: 30%;
+}
+.obrazky{
+    margin-left: 5%;
+    width:5%;
+    height: 90%;
+}
+#main{
+    display:flex;
+}
+#obrazek{
+    margin-left: 15%;
+    margin-top: 5%;
+    width:30%;
+    height:60%;
+}
+p,label{
+    font-size: 200%;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+
+}
+#text{
+    margin-left: 20%;
+    margin-top: 5%;
+}
+#cena{
+    font-size: 150%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+select{
+    width: 100%;
+    height:10%;
+    font-size: 200%;
+}
+#submit{
+    margin-top: 10%;
+    width: 80%;
+    height:10%;
+    font-size: 200%;
+    background-color: black;
+    color:white;
+}
+#submit:hover{
+    background-color: lightblue;
+    color: black;
+    transition:0.5s;
+}

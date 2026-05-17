@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="produkt.css">
+</head>
+<body>
+    <div id="info">
+        <div id="kontakt-nav"><a href="#kontakt">kontakt</a></div>
+        <div id="karty"><a href="karty.html">dárkové karty</a></div>
+    </div>
+    <div id="nav">
+        <button id="btn1"  onclick="location.href='zeny.html'">ženy</button>
+        <button onclick="location.href='muzi.html'">muži</button>
+        <button onclick="location.href='deti.html'">děti</button>
+        <h1 onclick="location.href='index.html'">E-Shop</h1>
+        <img src="stažený soubor.png" id="ucet" class="obrazky" onclick="location.href='ucet.html'">
+        <img src="stažený soubor (1).png" onclick="location.href='kosik.html'">
+    </div>
+    <div id="main">
+            <img src="images.jpg" id="obrazek" alt="">
+            <div id="text"><p>dětská mikina dino</p>
+            <p id="cena">900kč</p><br>
+            <label for="velikost">zvolte velikost</label>
+            <select name="velikost" id="velikost">
+                <option value="s">86cm</option>
+                <option value="m">92cm</option>
+                <option value="l">98cm</option>
+                <option value="xl">104cm</option>
+                <option value="XXL">110cm</option>
+                <option value="3XL">116cm</option>
+            </select>
+            <button onclick="window.alert('produkt byl přidán do košíku')" id="submit">přidat do košíku</button>
+            
+        </div>
+    </div>
+</body>
+</html>

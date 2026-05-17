@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="produkt.css">
+</head>
+<body>
+    <div id="info">
+        <div id="kontakt-nav"><a href="#kontakt">kontakt</a></div>
+        <div id="karty"><a href="karty.html">dárkové karty</a></div>
+    </div>
+    <div id="nav">
+        <button id="btn1"  onclick="location.href='zeny.html'">ženy</button>
+        <button onclick="location.href='muzi.html'">muži</button>
+        <button onclick="location.href='deti.html'">děti</button>
+        <h1 onclick="location.href='index.html'">E-Shop</h1>
+        <img src="stažený soubor.png" id="ucet" class="obrazky" onclick="location.href='ucet.html'">
+        <img src="stažený soubor (1).png" onclick="location.href='kosik.html'">
+    </div>
+    <div id="main">
+            <img src="shopping.webp" id="obrazek" alt="">
+            <div id="text"><p>dětské boty Geox</p>
+            <p id="cena"><s>1200</s> 1000kč</p><br>
+            <label for="velikost">zvolte velikost</label>
+            <select name="velikost" id="velikost">
+                <option value="25">25</option>
+                <option value="26">26</option>
+                <option value="27">27</option>
+                <option value="28">28</option>
+                <option value="29">29</option>
+                <option value="30">30</option>
+            </select>
+            <button onclick="window.alert('produkt byl přidán do košíku')" id="submit">přidat do košíku</button>
+            
+        </div>
+    </div>
+</body>
+</html>

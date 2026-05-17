@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="produkt.css">
+</head>
+<body>
+    <div id="info">
+        <div id="kontakt-nav"><a href="#kontakt">kontakt</a></div>
+        <div id="karty"><a href="karty.html">dárkové karty</a></div>
+    </div>
+    <div id="nav">
+        <button id="btn1"  onclick="location.href='zeny.html'">ženy</button>
+        <button onclick="location.href='muzi.html'">muži</button>
+        <button onclick="location.href='deti.html'">děti</button>
+        <h1 onclick="location.href='index.html'">E-Shop</h1>
+        <img src="stažený soubor.png" id="ucet" class="obrazky" onclick="location.href='ucet.html'">
+        <img src="stažený soubor (1).png" onclick="location.href='kosik.html'">
+    </div>
+    <div id="main">
+            <img src="shopping (3).webp" id="obrazek" alt="">
+            <div id="text"><p>dámský klobouk VIOLA</p>
+            <p id="cena">400kč</p><br>
+            <label for="velikost">zvolte velikost</label>
+            <select name="velikost" id="velikost">
+                <option value="s">S/M</option>
+                <option value="m">M/l</option>
+                <option value="l">L/XL</option>
+                <option value="xl">OSFM</option>
+            </select>
+            <button onclick="window.alert('produkt byl přidán do košíku')" id="submit">přidat do košíku</button>
+            
+        </div>
+    </div>
+</body>
+</html>

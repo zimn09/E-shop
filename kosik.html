@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="kosik.css">
+</head>
+<body>
+    
+    <div id="info">
+        <div id="kontakt-nav"><a href="#kontakt">kontakt</a></div>
+        <div id="karty"><a href="karty.html">dárkové karty</a></div>
+    </div>
+    <div id="nav">
+        <button id="btn1"  onclick="location.href='zeny.html'">ženy</button>
+        <button onclick="location.href='muzi.html'">muži</button>
+        <button onclick="location.href='deti.html'">děti</button>
+        <h1 onclick="location.href='index.html'">E-Shop</h1>
+        <img src="stažený soubor.png" id="ucet" class="obrazky" onclick="location.href='ucet.html'">
+        <img src="stažený soubor (1).png" onclick="location.href='kosik.html'">
+    </div>
+    <div id="kosik">
+        <div id="produkty">
+            <div id="text_pole">
+                <p>Váš košík je prázdný</p>
+            </div>
+                <button id="platba" onclick="location.href='index.html'">pokračovat v nákupu</button>
+        </div>
+            <div id="cena">
+                <p>odhadovaná celková cena : 0kč<br></p>
+                <button id="platba2" onclick="window.alert('máte prázdný košík')">pokračovat na platbu</button>
+            </div>
+    </div>
+</body>
+</html>
